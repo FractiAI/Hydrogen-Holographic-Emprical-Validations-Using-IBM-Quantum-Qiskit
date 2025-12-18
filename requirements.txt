@@ -19,3 +19,6 @@ pytest-cov>=3.0.0
 # Jupyter for examples (optional)
 jupyter>=1.0.0
 ipykernel>=6.0.0
+
+
+

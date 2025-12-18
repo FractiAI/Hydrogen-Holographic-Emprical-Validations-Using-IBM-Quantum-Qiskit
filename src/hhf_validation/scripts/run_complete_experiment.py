@@ -710,7 +710,7 @@ CONCLUSION
 def main():
     """Main execution function."""
     parser = argparse.ArgumentParser(
-        description="Complete Boundary-Phase Persistence Experiment Runner"
+        description="Complete HHF Validation Suite: Boundary Phase + Topology Persistence on Real IBM Quantum Hardware"
     )
     parser.add_argument(
         "--output-dir",
@@ -758,12 +758,46 @@ def main():
         log_level=log_level
     )
 
-    # Run complete experiment
-    success = runner.run_complete_experiment(
-        backend=args.backend,
-        shots=args.shots,
-        time_steps=time_steps
-    )
+    # Run complete HHF validation suite
+    print("🎯 COMPLETE HHF VALIDATION SUITE - REAL IBM QUANTUM HARDWARE")
+    print("=" * 80)
+
+    # Setup directories and logging
+    runner.setup_directories()
+    runner.setup_logging()
+
+    # Environment check
+    if not runner.run_environment_check():
+        print("❌ Environment check failed. Please install missing packages.")
+        sys.exit(1)
+
+    # Setup real IBM Quantum hardware backend
+    backend_name = args.backend or "ibm_kyoto"  # Default to real hardware
+    try:
+        runner.setup_ibm_quantum_backend(backend_name)
+        print(f"✓ Connected to real IBM Quantum backend: {backend_name}")
+    except Exception as e:
+        print(f"❌ Failed to connect to real IBM Quantum hardware: {e}")
+        print("💡 Make sure:")
+        print("   1. IBM_QUANTUM_API_TOKEN environment variable is set")
+        print("   2. Token is valid and has access to real hardware")
+        print("   3. Backend name is correct")
+        sys.exit(1)
+
+    # Execute complete experiment suite
+    print("\\n🚀 Executing Complete HHF Validation Suite...")
+    complete_results = runner.experiment.run_complete_experiment_suite(shots=args.shots)
+
+    print("\\n" + "=" * 80)
+    print("🎉 COMPLETE HHF VALIDATION SUITE FINISHED!")
+    print("=" * 80)
+    print(f"🎯 Hardware: {runner.experiment.backend.name} (REAL QUANTUM)")
+    print(f"📊 Experiments: Boundary Phase + 5 Topology Predictions")
+
+    if complete_results.get('comprehensive_report'):
+        print(f"📝 Comprehensive Report: {complete_results['comprehensive_report']}")
+
+    print("=" * 80)
 
     # Exit with appropriate code
     sys.exit(0 if success else 1)

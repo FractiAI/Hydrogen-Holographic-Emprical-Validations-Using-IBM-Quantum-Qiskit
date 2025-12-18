@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "timestamp": "2025-12-17T12:12:49.908707",
+    "backend": "<IBMBackend('ibm_fez')>",
+    "shots": 1024,
+    "num_qubits": 3,
+    "irrational_phases": {
+      "sqrt2": 1.4142135623730951,
+      "phi": 1.618033988749895,
+      "e": 2.718281828459045
+    }
+  },
+  "P1_topology_locked": {
+    "error": "'Support for backend.run() has been removed. Please see our migration guide https://quantum.cloud.ibm.com/docs/migration-guides/qiskit-runtime for instructions on how to migrate to the primitives interface.'"
+  },
+  "P2_minimal_unit": {
+    "error": "'Support for backend.run() has been removed. Please see our migration guide https://quantum.cloud.ibm.com/docs/migration-guides/qiskit-runtime for instructions on how to migrate to the primitives interface.'"
+  },
+  "P3_circuit_families": {
+    "linear_chain": [
+      {
+        "counts": {},
+        "circuit_depth": 0,
+        "gate_count": 0,
+        "error": "'Support for backend.run() has been removed. Please see our migration guide https://quantum.cloud.ibm.com/docs/migration-guides/qiskit-runtime for instructions on how to migrate to the primitives interface.'"
+      }
+    ],
+    "ring": [
+      {
+        "counts": {},
+        "circuit_depth": 0,
+        "gate_count": 0,
+        "error": "'Support for backend.run() has been removed. Please see our migration guide https://quantum.cloud.ibm.com/docs/migration-guides/qiskit-runtime for instructions on how to migrate to the primitives interface.'"
+      }
+    ],
+    "recursive_tree": [
+      {
+        "counts": {},
+        "circuit_depth": 0,
+        "gate_count": 0,
+        "error": "'Support for backend.run() has been removed. Please see our migration guide https://quantum.cloud.ibm.com/docs/migration-guides/qiskit-runtime for instructions on how to migrate to the primitives interface.'"
+      },
+      {
+        "counts": {},
+        "circuit_depth": 0,
+        "gate_count": 0,
+        "error": "'Support for backend.run() has been removed. Please see our migration guide https://quantum.cloud.ibm.com/docs/migration-guides/qiskit-runtime for instructions on how to migrate to the primitives interface.'"
+      }
+    ],
+    "grammar_closed": [
+      {
+        "counts": {},
+        "circuit_depth": 0,
+        "gate_count": 0,
+        "error": "'Support for backend.run() has been removed. Please see our migration guide https://quantum.cloud.ibm.com/docs/migration-guides/qiskit-runtime for instructions on how to migrate to the primitives interface.'"
+      },
+      {
+        "counts": {},
+        "circuit_depth": 0,
+        "gate_count": 0,
+        "error": "'Support for backend.run() has been removed. Please see our migration guide https://quantum.cloud.ibm.com/docs/migration-guides/qiskit-runtime for instructions on how to migrate to the primitives interface.'"
+      }
+    ]
+  },
+  "P4_grammar_superiority": {
+    "error": "'Support for backend.run() has been removed. Please see our migration guide https://quantum.cloud.ibm.com/docs/migration-guides/qiskit-runtime for instructions on how to migrate to the primitives interface.'"
+  },
+  "P5_peff_proxy": {
+    "error": "'Support for backend.run() has been removed. Please see our migration guide https://quantum.cloud.ibm.com/docs/migration-guides/qiskit-runtime for instructions on how to migrate to the primitives interface.'"
+  }
+}
